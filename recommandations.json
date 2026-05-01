@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "categorie": "Alimentation",
+    "sousCategorie": "Fruits et légumes",
+    "public": "Adultes",
+    "titre": "Consommer des fruits et légumes",
+    "recommandation": "Manger au moins 5 fruits et légumes par jour.",
+    "source": "Manger Bouger / PNNS"
+  },
+  {
+    "id": 2,
+    "categorie": "Alimentation",
+    "sousCategorie": "Fruits et légumes",
+    "public": "Enfants",
+    "titre": "Habituer les enfants aux fruits et légumes",
+    "recommandation": "Proposer des fruits et légumes à chaque repas pour installer progressivement de bonnes habitudes.",
+    "source": "Manger Bouger / PNNS"
+  },
+  {
+    "id": 3,
+    "categorie": "Alimentation",
+    "sousCategorie": "Légumes secs",
+    "public": "Adultes",
+    "titre": "Consommer des légumes secs",
+    "recommandation": "Manger des lentilles, pois chiches, haricots ou fèves au moins 2 fois par semaine.",
+    "source": "Manger Bouger / PNNS"
+  },
+  {
+    "id": 4,
+    "categorie": "Alimentation",
+    "sousCategorie": "Féculents complets",
+    "public": "Adultes",
+    "titre": "Privilégier les féculents complets",
+    "recommandation": "Choisir du pain complet, du riz complet, des pâtes complètes ou de la semoule complète au moins une fois par jour.",
+    "source": "Manger Bouger / PNNS"
+  },
+  {
+    "id": 5,
+    "categorie": "Alimentation",
+    "sousCategorie": "Eau",
+    "public": "Adultes",
+    "titre": "Boire de l’eau",
+    "recommandation": "Privilégier l’eau comme boisson principale au cours de la journée.",
+    "source": "Manger Bouger / PNNS"
+  },
+  {
+    "id": 6,
+    "categorie": "Alimentation",
+    "sousCategorie": "Boissons sucrées",
+    "public": "Adultes",
+    "titre": "Limiter les boissons sucrées",
+    "recommandation": "Réduire la consommation de sodas, jus sucrés et autres boissons sucrées.",
+    "source": "Manger Bouger / PNNS"
+  },
+  {
+    "id": 7,
+    "categorie": "Alimentation",
+    "sousCategorie": "Produits gras, sucrés, salés",
+    "public": "Adultes",
+    "titre": "Réduire les aliments trop gras, sucrés ou salés",
+    "recommandation": "Limiter les produits ultra-transformés, les aliments très sucrés, très salés ou très gras.",
+    "source": "Manger Bouger / PNNS"
+  },
+  {
+    "id": 8,
+    "categorie": "Alimentation",
+    "sousCategorie": "Poisson",
+    "public": "Adultes",
+    "titre": "Consommer du poisson",
+    "recommandation": "Manger du poisson deux fois par semaine, dont un poisson gras.",
+    "source": "Manger Bouger / PNNS"
+  },
+  {
+    "id": 9,
+    "categorie": "Alimentation",
+    "sousCategorie": "Viande",
+    "public": "Adultes",
+    "titre": "Limiter la viande hors volaille",
+    "recommandation": "Limiter la viande rouge et privilégier la volaille.",
+    "source": "Manger Bouger / PNNS"
+  },
+  {
+    "id": 10,
+    "categorie": "Alimentation",
+    "sousCategorie": "Charcuterie",
+    "public": "Adultes",
+    "titre": "Limiter la charcuterie",
+    "recommandation": "Réduire la consommation de charcuterie et en consommer seulement occasionnellement.",
+    "source": "Manger Bouger / PNNS"
+  },
+  {
+    "id": 11,
+    "categorie": "Alimentation",
+    "sousCategorie": "Fruits à coque",
+    "public": "Adultes",
+    "titre": "Consommer des fruits à coque non salés",
+    "recommandation": "Privilégier les noix, noisettes, amandes ou pistaches non salées.",
+    "source": "Manger Bouger / PNNS"
+  },
+  {
+    "id": 12,
+    "categorie": "Alimentation",
+    "sousCategorie": "Produits laitiers",
+    "public": "Enfants",
+    "titre": "Adapter les produits laitiers",
+    "recommandation": "Intégrer des produits laitiers dans l’alimentation en les adaptant à l’âge et aux besoins.",
+    "source": "Manger Bouger / PNNS"
+  },
+  {
+    "id": 13,
+    "categorie": "Alimentation",
+    "sousCategorie": "Repas",
+    "public": "Personnes âgées",
+    "titre": "Maintenir des repas réguliers",
+    "recommandation": "Continuer à prendre 3 repas par jour, même si les repas sont plus légers.",
+    "source": "Manger Bouger / PNNS"
+  },
+  {
+    "id": 14,
+    "categorie": "Alimentation",
+    "sousCategorie": "Nutrition",
+    "public": "Personnes âgées",
+    "titre": "Prévenir la dénutrition",
+    "recommandation": "Enrichir les repas si l’appétit diminue, par exemple avec du fromage râpé ou un œuf dans certaines préparations.",
+    "source": "Manger Bouger / PNNS"
+  },
+  {
+    "id": 15,
+    "categorie": "Activité physique",
+    "sousCategorie": "Marche",
+    "public": "Adultes",
+    "titre": "Bouger régulièrement",
+    "recommandation": "Pratiquer une activité physique régulière comme la marche, le vélo ou la natation.",
+    "source": "Manger Bouger / PNNS"
+  },
+  {
+    "id": 16,
+    "categorie": "Activité physique",
+    "sousCategorie": "Sédentarité",
+    "public": "Adultes",
+    "titre": "Limiter le temps assis",
+    "recommandation": "Réduire le temps passé assis et se lever régulièrement dans la journée.",
+    "source": "Manger Bouger / PNNS"
+  },
+  {
+    "id": 17,
+    "categorie": "Activité physique",
+    "sousCategorie": "Jeux actifs",
+    "public": "Enfants",
+    "titre": "Encourager les jeux actifs",
+    "recommandation": "Favoriser les jeux actifs, les déplacements à pied et les activités sportives adaptées à l’âge.",
+    "source": "Manger Bouger / PNNS"
+  },
+  {
+    "id": 18,
+    "categorie": "Activité physique",
+    "sousCategorie": "Renforcement musculaire",
+    "public": "Adultes",
+    "titre": "Renforcer les muscles",
+    "recommandation": "Intégrer des activités de renforcement musculaire dans la semaine.",
+    "source": "Manger Bouger / PNNS"
+  },
+  {
+    "id": 19,
+    "categorie": "Activité physique",
+    "sousCategorie": "Équilibre",
+    "public": "Personnes âgées",
+    "titre": "Préserver l’équilibre",
+    "recommandation": "Pratiquer des activités adaptées pour entretenir l’équilibre et limiter le risque de chute.",
+    "source": "Manger Bouger / PNNS"
+  },
+  {
+    "id": 20,
+    "categorie": "Activité physique",
+    "sousCategorie": "Temps écran",
+    "public": "Enfants",
+    "titre": "Limiter les écrans",
+    "recommandation": "Limiter le temps passé devant les écrans et encourager les pauses actives.",
+    "source": "Manger Bouger / PNNS"
+  }
+]
